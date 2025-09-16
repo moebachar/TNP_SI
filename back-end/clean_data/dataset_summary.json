@@ -1,0 +1,20 @@
+{
+  "dataset_info": {
+    "creation_date": "2025-09-02T19:28:54.562893",
+    "total_applications": 242,
+    "total_links": 452,
+    "description": "Clean, deduplicated dataset ready for SI sampling and training"
+  },
+  "processing_steps": [
+    "1. Removed exact duplicates from original applications",
+    "2. Detected similar app names using fuzzy matching",
+    "3. Merged similar names to canonical versions",
+    "4. Removed LDAP protocol as intermediary",
+    "5. Created balanced links with compatibility scoring",
+    "6. Applied strict thresholds for realistic connectivity"
+  ],
+  "files": {
+    "apps.csv": "242 applications with complete feature sets",
+    "links.csv": "452 balanced links with compatibility weights"
+  }
+}

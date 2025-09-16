@@ -1,0 +1,28 @@
+services:
+  tnp-si:
+    build: .
+    ports:
+      - "3000:3000"  # React frontend
+      - "5000:5000"  # Flask backend
+    volumes:
+      # Persist vector database
+      - tnp_chroma:/app/backend/chroma_db
+      # Mount data directory for persistence
+      - tnp_data:/app/backend/clean_data
+    environment:
+      - PYTHONPATH=/app/backend
+      - FLASK_ENV=production
+    healthcheck:
+      test: [
+        "CMD-SHELL",
+        "curl -f http://localhost:5000/health && curl -f http://localhost:5000/ && curl -f http://localhost:5000/datasets"
+      ]
+      interval: 30s
+      timeout: 15s
+      retries: 3
+      start_period: 60s
+    restart: unless-stopped
+
+volumes:
+  tnp_chroma:
+  tnp_data:

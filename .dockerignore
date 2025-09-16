@@ -1,0 +1,48 @@
+# Git
+.git
+.gitignore
+*.md
+
+# Node modules
+front-end/node_modules
+node_modules
+
+# Python cache
+**/__pycache__
+**/*.pyc
+**/*.pyo
+
+# Build outputs
+front-end/build
+front-end/dist
+
+# Development files
+**/.env
+**/.env.local
+**/.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Electron build artifacts
+front-end/dist
+front-end/portable-app
+
+# Large model files - commented out to include required models
+# back-end/*.pth
+# back-end/*.pkl
+
+# Temporary files
+tmp/
+temp/

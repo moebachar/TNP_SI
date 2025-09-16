@@ -1,0 +1,7 @@
+node_modules/ 
+front-end/dist/ 
+front-end/portable-app/ 
+back-end/chroma_db/ 
+*.log 
+.env 
+*.mp4 

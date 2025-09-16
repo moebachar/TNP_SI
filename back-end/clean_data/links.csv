@@ -1,0 +1,453 @@
+id,source,target,weight
+1,Apogée,ENT (Esup-Portail),0.556
+2,Apogée,Ypareo,0.556
+3,Apogée,SISE,0.667
+4,Apogée,CYCLADES,0.667
+5,Apogée,SIECLE,0.688
+6,Apogée,Cocktail,0.556
+7,Apogée,ENT Université,0.611
+8,SIFAC,SIHAM,0.722
+9,SIFAC,SIFAC demat,0.75
+10,SIFAC,Astre GF,0.625
+11,SIFAC,MASSAR,0.667
+12,SIFAC,SIECLE,0.562
+13,SIFAC,Talend Open Studio,0.556
+14,SIFAC,HELIOS,0.778
+15,SIHAM,SIFAC demat,0.625
+16,SIHAM,MASSAR,0.611
+17,SIHAM,SIECLE,0.562
+18,SIHAM,Talend Open Studio,0.556
+19,SIHAM,HELIOS,0.667
+20,Chorus Pro,Ypareo,0.562
+21,Chorus Pro,SIS Marchés,0.625
+22,Chorus Pro,Cegid Public,0.562
+23,Chorus Pro,Turnitin,0.562
+24,Chorus Pro,ADP Workforce Now,0.562
+25,Esup-eCandidat,Esup-transfert,0.562
+26,Esup-eCandidat,ESUP-stage,0.611
+27,Esup-eCandidat,Parcour'sup,0.667
+28,Esup-eCandidat,ESUP-Signature,0.611
+29,SAP,SAP ERP,0.611
+30,SAP,Astre GF,0.562
+31,Office 365,Google Workspace,0.571
+32,Office 365,Power BI,0.556
+33,Office 365,Power Automate,0.688
+34,Office 365,SharePoint Online,0.611
+35,Office 365,Microsoft Shifts,0.562
+36,Office 365,Azure DevOps,0.667
+37,Office 365,Microsoft Teams,0.611
+38,Teams,Microsoft Teams,0.611
+39,MOODLE,e-campus,0.562
+40,MOODLE,EPREL/Moodle,0.562
+41,SharePoint,Microsoft Outlook,0.556
+42,CAS,GAR,0.562
+43,CAS,Shibboleth,0.611
+44,CAS,Cocktail,0.556
+45,GLPI,OSCAR,0.611
+46,GLPI,e-campus,0.556
+47,GLPI,Adum,0.556
+48,GLPI,WooCommerce,0.556
+49,GLPI,Nagios,0.556
+50,GLPI,PrestaShop,0.556
+51,SCODOC,E-sup Pod,0.556
+52,Google Workspace,Power Automate,0.583
+53,Google Workspace,ONLYOFFICE,0.571
+54,Google Workspace,Google Docs,0.643
+55,ADE,Pronote,0.562
+56,Zoom,Zapier,0.556
+57,Zoom,Slack,0.556
+58,ALMA,SFX,0.556
+59,ALMA,WorldCat Discovery,0.571
+60,ALMA,Primo,0.611
+61,ALMA,OCLC WorldCat,0.562
+62,ALMA,OCLC WorldShare,0.643
+63,Business Object,Iway Flux,0.556
+64,Business Object,SAP Data Services,0.556
+65,Business Object,WebFOCUS,0.611
+66,Business Object,Cocktail,0.556
+67,HAL,e-campus,0.556
+68,LimeSurvey,e-campus,0.556
+69,LimeSurvey,WordPress,0.556
+70,ENT (Esup-Portail),Esup-transfert,0.562
+71,ENT (Esup-Portail),ORI-OAI,0.556
+72,ENT (Esup-Portail),Amétys,0.625
+73,ENT (Esup-Portail),Shibboleth,0.556
+74,ENT (Esup-Portail),Esup-Portail uPortal,0.611
+75,ENT (Esup-Portail),SISE,0.667
+76,ENT (Esup-Portail),Jenkins,0.562
+77,ENT (Esup-Portail),Cocktail,0.611
+78,ENT (Esup-Portail),ENT Université,0.722
+79,PÉGASE,e-sup,0.722
+80,PÉGASE,Ypareo,0.556
+81,PÉGASE,SIS Marchés,0.556
+82,PÉGASE,CYCLADES,0.556
+83,Esup-transfert,ESUP-stage,0.625
+84,Esup-transfert,Amétys,0.571
+85,Esup-transfert,Esup-Portail uPortal,0.562
+86,Esup-transfert,ESUP-Signature,0.562
+87,Esup-transfert,Talend Open Studio,0.562
+88,Esup-transfert,ENT Université,0.625
+89,Esup-transfert,IntelliJ IDEA,0.571
+90,ORI-OAI,Apache Solr,0.562
+91,SEBINA,WorldCat Discovery,0.583
+92,SEBINA,OCLC WorldCat,0.571
+93,SEBINA,Cocktail,0.562
+94,SEBINA,OCLC WorldShare,0.583
+95,ARES,Navisworks,0.6
+96,ARES,WinRAR,0.8
+97,Esup-mdw,Esup-Portail uPortal,0.556
+98,ESUP-stage,Adum,0.556
+99,ESUP-stage,ESUP-Signature,0.556
+100,ESUP-stage,MASSAR,0.556
+101,Chronotime,NationBuilder,0.571
+102,Chronotime,LibAnswers,0.571
+103,OSCAR,Adum,0.556
+104,OSCAR,Matomo,0.556
+105,OSCAR,GESLAB,0.611
+106,e-campus,EPREL/Moodle,0.667
+107,e-campus,E-sup Mon dossier Web,0.556
+108,e-campus,Unicampus,0.556
+109,e-campus,Calcium,0.556
+110,e-campus,WooCommerce,0.556
+111,e-campus,ENT MonLycée.net,0.611
+112,EPREL/Moodle,Matomo,0.556
+113,EPREL/Moodle,ENT MonLycée.net,0.556
+114,Amétys,Esup-Portail uPortal,0.625
+115,Amétys,Oracle Forms,0.562
+116,Amétys,Cocktail,0.562
+117,Amétys,ENT Université,0.625
+118,MoveOn,CMS,0.556
+119,MoveOn,NationBuilder,0.688
+120,Adum,Gestimmo,0.571
+121,Adum,Calcium,0.556
+122,Adum,WooCommerce,0.611
+123,Adum,WordPress,0.556
+124,Adum,PrestaShop,0.611
+125,DSpace,Zapier,0.556
+126,DSpace,Firebase,0.571
+127,Video protection,Kaltura Video Platform,0.556
+128,LVS2,MySQL,0.583
+129,LVS2,Keepalived,0.583
+130,Gestimmo,Compilatio,0.571
+131,Gestimmo,Calcium,0.571
+132,Iway Flux,Esup-Portail uPortal,0.556
+133,Iway Flux,SAP Data Services,0.556
+134,Iway Flux,Apache Kafka,0.643
+135,Iway Flux,Cocktail,0.611
+136,Iway Flux,Apache Solr,0.562
+137,Iway Flux,Elasticsearch,0.571
+138,Beekast,Wooclap,0.786
+139,Galaxy,GAIA,0.625
+140,CMS,WordPress,0.611
+141,winpaie,Sage Paie,0.6
+142,OSE,Consul,0.562
+143,OSE,Red Hat Ansible Automation Platform,0.562
+144,Papercut,Microsoft Print Management,0.583
+145,Identity,Keycloak,0.556
+146,Kantar media,Google Tag Manager,0.667
+147,AutoCAD,Revit,0.562
+148,AutoCAD,SketchUp,0.562
+149,AutoCAD,Bentley MicroStation,0.688
+150,Revit,Bentley MicroStation,0.625
+151,Revit,Navisworks,0.833
+152,Revit,GMSH,0.6
+153,Revit,Autodesk Revit,0.786
+154,Revit,WinRAR,0.667
+155,Paybox,Compilatio,0.562
+156,Paybox,Rebu (Libcal),0.611
+157,E-sup Mon dossier Web,Compilatio,0.562
+158,E-sup Mon dossier Web,Matomo,0.556
+159,E-sup Mon dossier Web,Calcium,0.667
+160,E-sup Mon dossier Web,WooCommerce,0.556
+161,E-sup Mon dossier Web,ENT MonLycée.net,0.556
+162,E-sup Mon dossier Web,H5P,0.562
+163,Compilatio,Calcium,0.562
+164,Compilatio,LibGuides,0.562
+165,Compilatio,Formaeva,0.667
+166,Compilatio,Turnitin,0.625
+167,Ypareo,Unicampus,0.556
+168,Ypareo,SIS Marchés,0.667
+169,Ypareo,SISE,0.667
+170,Ypareo,CYCLADES,0.556
+171,Ypareo,SFX,0.556
+172,Ypareo,Accuro EMR,0.562
+173,Ypareo,Blackboard Learn,0.556
+174,Ypareo,ORCID,0.556
+175,Ypareo,Cegid Public,0.556
+176,Unicampus,Accuro EMR,0.562
+177,Unicampus,NationBuilder,0.562
+178,SIFAC demat,ESUP-Signature,0.562
+179,SIFAC demat,Astre GF,0.571
+180,SIFAC demat,MASSAR,0.625
+181,SIFAC demat,SIECLE,0.571
+182,SIFAC demat,HELIOS,0.75
+183,SIS Marchés,CYCLADES,0.556
+184,SIS Marchés,ORCID,0.556
+185,SIS Marchés,Turnitin,0.611
+186,SIS Marchés,ADP Workforce Now,0.562
+187,Matomo,Calcium,0.556
+188,Matomo,WooCommerce,0.556
+189,Matomo,WordPress,0.556
+190,Matomo,Magento,0.562
+191,Matomo,WebFOCUS,0.556
+192,Matomo,PrestaShop,0.611
+193,Calcium,WooCommerce,0.667
+194,Calcium,ENT MonLycée.net,0.556
+195,Calcium,Magento,0.562
+196,Calcium,PrestaShop,0.611
+197,Voltaire,LibAnswers,0.571
+198,Voltaire,Sydo,0.75
+199,Augure,NationBuilder,0.75
+200,Bibliotheca Library Connect,WorldCat Discovery,0.625
+201,Bibliotheca Library Connect,OCLC WorldCat,0.75
+202,Bibliotheca Library Connect,LibAnswers,0.6
+203,Bibliotheca Library Connect,LibGuides,0.6
+204,Bibliotheca Library Connect,OCLC WorldShare,0.6
+205,Rebu (Libcal),LibGuides,0.562
+206,Microsoft Dynamics 365,Power Automate,0.562
+207,SketchUp,Bentley MicroStation,0.556
+208,MySQL,PostgreSQL,0.556
+209,Bentley MicroStation,Sage 100 Comptabilité,0.556
+210,Bentley MicroStation,Navisworks,0.583
+211,Bentley MicroStation,Autodesk Revit,0.625
+212,SAP ERP,Astre GF,0.562
+213,SAP ERP,Cegid Public,0.556
+214,GAR,Shibboleth,0.625
+215,GAR,OpenAthens,0.6
+216,GAR,ORCID,0.562
+217,Sage 100 Comptabilité,Sage 100 Gestion Commerciale,0.778
+218,Sage 100 Comptabilité,Sage Paie,0.611
+219,Sage 100 Comptabilité,SAGE 100,0.667
+220,Shibboleth,Cocktail,0.556
+221,SAP HANA,SAP Data Services,0.571
+222,SAP HANA,Splunk,0.571
+223,Esup-Portail uPortal,SISE,0.556
+224,Esup-Portail uPortal,Cocktail,0.611
+225,Esup-Portail uPortal,ENT Université,0.611
+226,WooCommerce,WordPress,0.556
+227,WooCommerce,Magento,0.688
+228,WooCommerce,PrestaShop,0.667
+229,SAP Data Services,WebFOCUS,0.611
+230,SISE,CYCLADES,0.556
+231,SISE,Cocktail,0.556
+232,SISE,ENT Université,0.611
+233,WordPress,PrestaShop,0.556
+234,Sage 100 Gestion Commerciale,SAGE 100,0.778
+235,GESLAB,MASSAR,0.556
+236,Greenlight,Calendly,0.611
+237,Navisworks,GMSH,0.6
+238,Navisworks,OBS Studio,0.667
+239,Navisworks,Autodesk Revit,0.833
+240,Navisworks,VLC Media Player,0.583
+241,Navisworks,WinRAR,0.667
+242,Navisworks,R,0.6
+243,Power BI,Power Automate,0.562
+244,Power BI,Microsoft Shifts,0.562
+245,Power BI,Microsoft Power BI,0.611
+246,Power BI,Azure DevOps,0.556
+247,Power Automate,SharePoint Online,0.625
+248,Power Automate,Microsoft Shifts,0.562
+249,Power Automate,Firebase,0.583
+250,Power Automate,Azure DevOps,0.75
+251,Power Automate,Microsoft Teams,0.625
+252,Power Automate,Google Docs,0.583
+253,Blackboard Learn,ADP Workforce Now,0.562
+254,SharePoint Online,Azure DevOps,0.556
+255,GMSH,OBS Studio,0.6
+256,GMSH,Autodesk Revit,0.6
+257,GMSH,WinRAR,0.6
+258,Microsoft Word,Microsoft Outlook,0.667
+259,Microsoft Word,Outlook,0.722
+260,WorldCat Discovery,Primo,0.643
+261,WorldCat Discovery,OCLC WorldCat,0.714
+262,WorldCat Discovery,LibAnswers,0.583
+263,WorldCat Discovery,OCLC WorldShare,0.667
+264,OBS Studio,Autodesk Revit,0.571
+265,OBS Studio,VLC Media Player,0.75
+266,OBS Studio,WinRAR,0.667
+267,Calendly,Zapier,0.556
+268,Calendly,Hootsuite,0.556
+269,Magento,PrestaShop,0.688
+270,Milestone XProtect,Genetec Security Center,0.571
+271,PowerPoint,Microsoft Outlook,0.556
+272,PowerPoint,WinRAR,0.583
+273,PowerPoint,Outlook,0.556
+274,Salesforce,HubSpot,0.556
+275,Salesforce,Adobe Analytics,0.562
+276,Zapier,Firebase,0.571
+277,Zapier,Red Hat Ansible Automation Platform,0.611
+278,Zapier,Slack,0.611
+279,Zapier,Mailchimp,0.556
+280,Zapier,HubSpot,0.556
+281,Zapier,GitLab,0.611
+282,Zapier,Adobe Analytics,0.562
+283,Microsoft Shifts,Azure DevOps,0.562
+284,Firebase,Red Hat Ansible Automation Platform,0.571
+285,Firebase,Slack,0.571
+286,Autodesk Revit,VLC Media Player,0.571
+287,Autodesk Revit,WinRAR,0.667
+288,Autodesk Revit,R,0.571
+289,Primo,OCLC WorldCat,0.625
+290,Primo,OCLC WorldShare,0.643
+291,OpenFOAM,ParaView,0.583
+292,NationBuilder,LibAnswers,0.571
+293,NationBuilder,ORCID,0.562
+294,ONLYOFFICE,Google Docs,0.571
+295,OCLC WorldCat,OCLC WorldShare,0.667
+296,Microsoft Azure Active Directory,LDAP Active Directory,0.786
+297,Astre GF,HELIOS,0.688
+298,MASSAR,HELIOS,0.556
+299,VLC Media Player,WinRAR,0.583
+300,Red Hat Ansible Automation Platform,GitLab,0.556
+301,Google Analytics,Adobe Analytics,0.571
+302,Apache Kafka,Cocktail,0.571
+303,Apache Kafka,Elasticsearch,0.571
+304,Apache Kafka,Talend Open Studio,0.571
+305,Slack,HubSpot,0.556
+306,Slack,Hootsuite,0.556
+307,Slack,GitLab,0.556
+308,Mailchimp,HubSpot,0.556
+309,Mailchimp,Adobe Analytics,0.562
+310,SIECLE,HELIOS,0.562
+311,Jenkins,Cocktail,0.562
+312,Jenkins,ENT Université,0.562
+313,FusionInventory,OCS Inventory NG,0.625
+314,Kaltura,Kaltura Video Platform,0.611
+315,Azure DevOps,Microsoft Teams,0.611
+316,LibAnswers,LibGuides,0.571
+317,LibAnswers,OCLC WorldShare,0.583
+318,HubSpot,Hootsuite,0.556
+319,HubSpot,Adobe Analytics,0.562
+320,Cocktail,Elasticsearch,0.571
+321,Cocktail,Talend Open Studio,0.556
+322,Cocktail,ENT Université,0.611
+323,Elasticsearch,Talend Open Studio,0.571
+324,Elasticsearch,Alfresco,0.571
+325,Talend Open Studio,WinRAR,0.583
+326,Talend Open Studio,HELIOS,0.556
+327,Talend Open Studio,IntelliJ IDEA,0.688
+328,Microsoft Outlook,Outlook,0.667
+329,Formaeva,Turnitin,0.667
+330,WinRAR,R,0.6
+331,WinRAR,IntelliJ IDEA,0.667
+332,ORI-OAI,PostgreSQL,0.205
+333,Contrôles d'accès,Synchro,0.245
+334,Microsoft Print Management,SINAPS,0.335
+335,Magento,OCS Inventory NG,0.217
+336,Teams,WooCommerce,0.206
+337,CMS,KX ETL,0.301
+338,PowerPoint,SAP,0.24
+339,OpenAIRE,SHERPA RoMEO,0.309
+340,Sage 100 Gestion Commerciale,Voeux INSPE,0.318
+341,Pronote,Talend Open Studio,0.201
+342,Apache Directory Studio,MoveOn,0.34
+343,Qioz,Videosurveillance,0.231
+344,Calcium,LibGuides,0.22
+345,ENT (Esup-Portail),MySQL,0.272
+346,ONLYOFFICE,Ubicast,0.253
+347,Azure DevOps,CAS,0.292
+348,ENT Université,Esup-mdw,0.276
+349,E-sup Mon dossier Web,WebFOCUS,0.366
+350,Cegid Public,Microsoft Azure Active Directory,0.372
+351,Beekast,Microsoft Shifts,0.341
+352,CAS,Canvas LMS,0.246
+353,Business Object,Paybox,0.371
+354,HELIOS,PÉGASE,0.276
+355,ENT MonLycée.net,MASSAR,0.367
+356,Rebu (Libcal),Trombinoscope,0.271
+357,Apache Kafka,Easy repro,0.34
+358,Adobe Experience Manager,ParaView,0.214
+359,MASSAR,Security manager,0.307
+360,Synchro,Trombinoscope,0.292
+361,AutoCAD,ENT Université,0.328
+362,Milestone XProtect,Voeux INSPE,0.337
+363,Formaeva,Hootsuite,0.355
+364,DocuSign,winpaie,0.206
+365,Sage 100 Comptabilité,Ypareo,0.254
+366,Bonita BPM,SAP Ariba,0.389
+367,OverDrive Sora,PrestaShop,0.263
+368,Power Automate,VLC Media Player,0.279
+369,STEP,Splunk,0.292
+370,Kantar media,e-campus,0.249
+371,ANTAI,PowerPoint,0.253
+372,Oracle Forms,SAP Data Services,0.38
+373,Ez Paarse,Sage 100 Comptabilité,0.244
+374,GMSH,e-campus,0.299
+375,Adobe Primetime,GLPI,0.372
+376,Visual Studio Code,e-sup,0.232
+377,ParaView,WooCommerce,0.319
+378,Bentley MicroStation,MySQL,0.319
+379,GESLAB,Zotero,0.25
+380,Discourse,WebFOCUS,0.388
+381,FusionInventory,ParaView,0.223
+382,ANTAI,Cegid Public,0.35
+383,Hootsuite,STEP,0.268
+384,E-sup Mon dossier Web,WordPress,0.232
+385,Apogée,FusionInventory,0.375
+386,Blackboard Learn,Kantar media,0.352
+387,SAP Ariba,SharePoint Online,0.221
+388,Mahara,Visual Studio Code,0.368
+389,OCLC WorldCat,SharePoint Online,0.24
+390,LibGuides,Microsoft Dynamics 365,0.232
+391,ENT Université,NCBI BLAST,0.306
+392,Apogée,NationBuilder,0.265
+393,Chorus Pro,ORI-OAI,0.386
+394,LDAP Active Directory,OverDrive Sora,0.361
+395,Google Workspace,OSE,0.248
+396,Business Object,GAIA,0.217
+397,Collabora Online,Microsoft Outlook,0.214
+398,MARC21,ORCID,0.353
+399,ESUP-stage,Red Hat Ansible Automation Platform,0.295
+400,Adum,Splunk Enterprise Security,0.253
+401,OCLC WorldCat,R,0.285
+402,Bonita BPM,ServiceNow,0.308
+403,Azure DevOps,SAKAI,0.24
+404,Sage 100 Comptabilité,Wooclap,0.399
+405,Microsoft Dynamics 365,SHERPA RoMEO,0.288
+406,CYCLADES,MEDITECH,0.224
+407,BigBlueButton,pix,0.268
+408,Autodesk Revit,WebFOCUS,0.246
+409,SIFAC,Voeux INSPE,0.214
+410,Astre GF,Nextcloud,0.246
+411,Teams,Turnitin,0.372
+412,Microsoft Word,Zoom,0.248
+413,Apache Kafka,Collabora Online,0.243
+414,Chronotime,Kaltura,0.387
+415,Microsoft Shifts,Zapier,0.295
+416,Genetec Security Center,Greenlight,0.361
+417,ENT (Esup-Portail),Iway Flux,0.219
+418,Augure,SISE,0.285
+419,GESLAB,HELIOS,0.346
+420,Slack,VLC Media Player,0.397
+421,Nextcloud,PÉGASE,0.281
+422,Calcium,GitLab,0.372
+423,Beekast,Papercut,0.238
+424,Sage 100 Gestion Commerciale,e-campus,0.284
+425,Heartbeat,Videosurveillance,0.25
+426,ALMA,ENT Université,0.289
+427,Discourse,Tableau,0.31
+428,GLPI,SHERPA RoMEO,0.4
+429,Adobe Analytics,Talend,0.394
+430,Google Tag Manager,ServiceNow,0.37
+431,Adum,Shibboleth,0.297
+432,Bonita BPM,HELIOS,0.28
+433,Adum,Nextcloud,0.276
+434,Kantar media,SAP ERP,0.385
+435,ENT MonLycée.net,Genetec Security Center,0.257
+436,Mailchimp,OPCO Portal,0.399
+437,Canvas LMS,Milestone XProtect,0.344
+438,Iway Flux,e-sup,0.259
+439,Firebase,Google Workspace,0.347
+440,GitHub,Nextcloud,0.263
+441,GLPI,Oracle Forms,0.295
+442,Alfresco,Zebra RFID Solutions,0.306
+443,GMSH,Google Workspace,0.216
+444,ADE,Gestimmo,0.319
+445,Discourse,Slack,0.247
+446,ARES,IntelliJ IDEA,0.378
+447,Firebase,Papercut,0.319
+448,Business Object,Microsoft Azure Active Directory,0.284
+449,Oracle Forms,Salesforce,0.305
+450,ADP Workforce Now,Identity,0.241
+451,PrestaShop,Ypareo,0.248
+452,Chronotime,Kibana,0.334

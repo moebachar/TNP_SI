@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<posProject>
+  <metadata>
+    <name>Nouveau Diagramme POS</name>
+    <description>Architecture POS - Données métier uniquement</description>
+    <version>3.0</version>
+    <created>2025-09-10T20:01:33.839Z</created>
+    <lastModified>2025-09-10T20:01:33.839Z</lastModified>
+    <author>Utilisateur Claude Code</author>
+    <domain>general</domain>
+  </metadata>
+
+  <!-- Applications avec leurs colonnes métier -->
+  <applications>
+  </applications>
+
+  <!-- Structure des blocs avec contenu métier -->
+  <blocks>
+    <block id="indicators" title="Indicateurs de pilotage" type="indicators" color="#e6f7ff">
+      <items>
+      </items>
+    </block>
+
+    <block id="applications" title="Applications" type="applications" color="#fff2e8">
+      <items>
+        <!-- Applications seront automatiquement peuplées depuis la section applications -->
+      </items>
+    </block>
+
+    <block id="core_functions" title="Fonctions clés / cœurs de métier" type="core_functions" color="#f6ffed">
+      <subBlocks>
+      </subBlocks>
+    </block>
+
+    <block id="support_functions" title="Fonctions support" type="support_functions" color="#f9f0ff">
+      <subBlocks>
+      </subBlocks>
+    </block>
+
+    <block id="exchanges" title="Échanges" type="exchanges" color="#e6f7ff">
+      <subBlocks>
+      </subBlocks>
+    </block>
+
+    <block id="reference_data" title="Données de référence" type="reference_data" color="#f6ffed">
+      <items>
+      </items>
+    </block>
+
+    <block id="produced_data" title="Données produites" type="produced_data" color="#fff2e8">
+      <items>
+      </items>
+    </block>
+
+  </blocks>
+
+</posProject>

@@ -1,0 +1,53 @@
+# Core dependencies for ollama and RAG pipeline
+ollama
+PyPDF2
+chromadb
+pandas
+numpy
+
+# API integrations
+openai
+anthropic
+
+flask
+flask-cors
+
+# Network analysis and graph processing
+networkx
+node2vec
+
+# Machine Learning & Deep Learning (PyTorch ecosystem)
+torch
+torchvision
+torchaudio
+torch-geometric
+sentence-transformers
+scikit-learn
+
+# Additional ML utilities
+transformers
+datasets
+
+# Visualization and progress tracking
+matplotlib
+seaborn
+tensorboard==2.20.0
+tqdm
+Pillow
+
+# Utilities and system
+requests
+python-dateutil
+psutil
+pathlib2
+
+# Optional: Development and notebook support
+jupyter
+ipython
+
+# PDF generation libraries
+reportlab==3.6.0
+
+# Additional required packages
+werkzeug
+pyyaml

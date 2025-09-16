@@ -1,0 +1,27 @@
+{
+  "total_samples": 3000,
+  "samples_per_domain": 600,
+  "size_distribution": {
+    "small": 600,
+    "medium": 1500,
+    "large": 900
+  },
+  "domain_distribution": {
+    "educational": 600,
+    "business_enterprise": 600,
+    "technical_development": 600,
+    "library_research": 600,
+    "mixed": 600
+  },
+  "pattern_distribution": {
+    "hub": 721,
+    "mesh": 779,
+    "chain": 727,
+    "mixed": 773
+  },
+  "generation_date": "2025-09-02T19:35:46.959262",
+  "strategy": "Equal domain representation with training targets for maximum diversity",
+  "targets_recalculated": true,
+  "recalculation_method": "interoperability_score_improvement",
+  "recalculation_date": "2025-09-03T19:01:23.722675"
+}

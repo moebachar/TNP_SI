@@ -1,0 +1,792 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<posProject>
+  <metadata>
+    <name>Système d&#39;Information Universitaire - Campus Numérique (Données API Enrichies)</name>
+    <description>Architecture complète du système d&#39;information d&#39;un établissement d&#39;enseignement supérieur français, incluant la gestion académique, administrative, financière et les services numériques avec données API complètes.</description>
+    <version>3.0</version>
+    <created>2025-01-15T09:00:00.000Z</created>
+    <lastModified>2025-09-11T12:59:42.716Z</lastModified>
+    <author>Architecture SI - DSI Université (Données API Enrichies)</author>
+    <domain>educational</domain>
+  </metadata>
+
+  <!-- Applications avec leurs colonnes métier -->
+  <applications>
+    <application id="app-1" name="Apogée" color="#1890ff" description="Gestion complète de la scolarité universitaire">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Core"/>
+      </columns>
+    </application>
+    <application id="app-2" name="SIFAC" color="#52c41a" description="Système d&#39;Information Financier et Comptable">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Support"/>
+      </columns>
+    </application>
+    <application id="app-3" name="MOODLE" color="#fa8c16" description="Plateforme d&#39;apprentissage en ligne">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Core"/>
+      </columns>
+    </application>
+    <application id="app-4" name="SCODOC" color="#13c2c2" description="Gestion de la scolarité et des notes">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Core"/>
+      </columns>
+    </application>
+    <application id="app-5" name="PÉGASE" color="#722ed1" description="Système national de gestion de la scolarité">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Core"/>
+      </columns>
+    </application>
+    <application id="app-6" name="Teams" color="#eb2f96" description="Plateforme de communication et collaboration">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Core"/>
+      </columns>
+    </application>
+    <application id="app-7" name="Office 365" color="#f5222d" description="Suite bureautique cloud Microsoft">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Support"/>
+      </columns>
+    </application>
+    <application id="app-8" name="SharePoint" color="#fa541c" description="Plateforme de collaboration web">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Support"/>
+      </columns>
+    </application>
+    <application id="app-9" name="ENT (Esup-Portail)" color="#faad14" description="Environnement Numérique de Travail">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Integration"/>
+      </columns>
+    </application>
+    <application id="app-10" name="CAS" color="#a0d911" description="Service d&#39;authentification centralisé">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Support"/>
+      </columns>
+    </application>
+    <application id="app-11" name="GLPI" color="#52c41a" description="Gestion des services informatiques">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Support"/>
+      </columns>
+    </application>
+    <application id="app-12" name="BigBlueButton" color="#1890ff" description="Plateforme de webconférence">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Core"/>
+      </columns>
+    </application>
+    <application id="app-13" name="Nextcloud" color="#13c2c2" description="Plateforme de stockage et collaboration">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Support"/>
+      </columns>
+    </application>
+    <application id="app-14" name="ESUP-stage" color="#722ed1" description="Gestion des stages étudiants">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Core"/>
+      </columns>
+    </application>
+    <application id="app-15" name="Esup-eCandidat" color="#eb2f96" description="Gestion des candidatures">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Core"/>
+      </columns>
+    </application>
+    <application id="app-16" name="ALMA" color="#f5222d" description="Plateforme de services bibliothécaires">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="General"/>
+      </columns>
+    </application>
+    <application id="app-17" name="HAL" color="#fa541c" description="Archives ouvertes">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="General"/>
+      </columns>
+    </application>
+    <application id="app-18" name="ORI-OAI" color="#faad14" description="Archives institutionnelles">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="General"/>
+      </columns>
+    </application>
+    <application id="app-19" name="Chronotime" color="#a0d911" description="Gestion du temps de travail">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Support"/>
+      </columns>
+    </application>
+    <application id="app-20" name="ADE" color="#52c41a" description="Gestion des emplois du temps">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Core"/>
+      </columns>
+    </application>
+    <application id="app-21" name="Zoom" color="#13c2c2" description="Visioconférence">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Core"/>
+      </columns>
+    </application>
+    <application id="app-22" name="Talend" color="#722ed1" description="Plateforme d&#39;intégration de données">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Integration"/>
+      </columns>
+    </application>
+    <application id="app-23" name="LimeSurvey" color="#eb2f96" description="Création et gestion d&#39;enquêtes">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Integration"/>
+      </columns>
+    </application>
+    <application id="app-24" name="Esup-transfert" color="#f5222d" description="Transfert sécurisé de fichiers">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Support"/>
+      </columns>
+    </application>
+    <application id="app-25" name="Business Object" color="#fa541c" description="Business Intelligence et reporting">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Support"/>
+      </columns>
+    </application>
+    <application id="app-26" name="SINAPS" color="#faad14" description="Plateforme de simulation numérique">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="General"/>
+      </columns>
+    </application>
+    <application id="app-27" name="Sphinx" color="#a0d911" description="Moteur de recherche full-text">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="General"/>
+      </columns>
+    </application>
+    <application id="app-28" name="e-campus" color="#52c41a" description="Plateforme de gestion de campus">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Core"/>
+      </columns>
+    </application>
+    <application id="app-29" name="Amétys" color="#13c2c2" description="Système de gestion de contenu">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="General"/>
+      </columns>
+    </application>
+    <application id="app-30" name="Parcour&#39;sup" color="#722ed1" description="Plateforme nationale d&#39;orientation">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Integration"/>
+      </columns>
+    </application>
+    <application id="app-31" name="OSCAR" color="#eb2f96" description="Dossier médical électronique">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="General"/>
+      </columns>
+    </application>
+    <application id="app-32" name="Google Workspace" color="#f5222d" description="Suite collaborative Google">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Business Support"/>
+      </columns>
+    </application>
+    <application id="app-33" name="SEBINA" color="#fa541c" description="Système intégré de gestion de bibliothèque">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="General"/>
+      </columns>
+    </application>
+    <application id="app-34" name="Esup-mdw" color="#faad14" description="Gestion des données maîtres">
+      <columns>
+        <column name="type_application" value="Application"/>
+        <column name="architecture" value="Web"/>
+        <column name="environnement" value="Production"/>
+        <column name="technologie" value="Web"/>
+        <column name="secteur_utilisation" value="Général"/>
+        <column name="base_donnees" value="Unknown"/>
+        <column name="protocoles_supportes" value="HTTP"/>
+        <column name="formats_donnees_supportes" value="JSON"/>
+        <column name="fonction" value="Integration"/>
+      </columns>
+    </application>
+  </applications>
+
+  <!-- Structure des blocs avec contenu métier -->
+  <blocks>
+    <block id="indicators" title="Indicateurs de Pilotage" type="core_functions" color="#e6f7ff">
+      <subBlocks>
+        <subBlock id="performance_indicators" title="Indicateurs de Performance">
+          <functions>
+            <function id="kpi_academic" title="KPI Académiques">
+              <associatedApps>
+                <appId>app-25</appId>
+              </associatedApps>
+            </function>
+            <function id="kpi_financial" title="KPI Financiers">
+              <associatedApps>
+                <appId>app-2</appId>
+                <appId>app-25</appId>
+              </associatedApps>
+            </function>
+            <function id="dashboard_management" title="Tableaux de Bord">
+              <associatedApps>
+                <appId>app-25</appId>
+              </associatedApps>
+            </function>
+          </functions>
+        </subBlock>
+        <subBlock id="quality_indicators" title="Indicateurs Qualité">
+          <functions>
+            <function id="student_satisfaction" title="Satisfaction Étudiante">
+              <associatedApps>
+                <appId>app-23</appId>
+              </associatedApps>
+            </function>
+            <function id="academic_quality" title="Qualité Académique">
+              <associatedApps>
+                <appId>app-1</appId>
+                <appId>app-4</appId>
+              </associatedApps>
+            </function>
+          </functions>
+        </subBlock>
+      </subBlocks>
+    </block>
+
+    <block id="applications" title="Applications" type="applications" color="#fff2e8">
+      <items>
+        <!-- Applications seront automatiquement peuplées depuis la section applications -->
+      </items>
+    </block>
+
+    <block id="core_functions" title="Fonctions Clés" type="core_functions" color="#f6ffed">
+      <subBlocks>
+        <subBlock id="academic_management" title="Gestion Académique">
+          <functions>
+            <function id="student_registration" title="Inscription Étudiants">
+              <associatedApps>
+                <appId>app-1</appId>
+                <appId>app-5</appId>
+                <appId>app-15</appId>
+              </associatedApps>
+            </function>
+            <function id="curriculum_tracking" title="Suivi Cursus">
+              <associatedApps>
+                <appId>app-1</appId>
+                <appId>app-4</appId>
+                <appId>app-5</appId>
+              </associatedApps>
+            </function>
+            <function id="grade_management" title="Gestion des Notes">
+              <associatedApps>
+                <appId>app-1</appId>
+                <appId>app-4</appId>
+              </associatedApps>
+            </function>
+            <function id="diploma_issuance" title="Délivrance Diplômes">
+              <associatedApps>
+                <appId>app-1</appId>
+                <appId>app-5</appId>
+              </associatedApps>
+            </function>
+          </functions>
+        </subBlock>
+        <subBlock id="teaching_functions" title="Fonctions Pédagogiques">
+          <functions>
+            <function id="online_learning" title="Apprentissage en Ligne">
+              <associatedApps>
+                <appId>app-3</appId>
+                <appId>app-28</appId>
+              </associatedApps>
+            </function>
+            <function id="course_planning" title="Planification Cours">
+              <associatedApps>
+                <appId>app-20</appId>
+              </associatedApps>
+            </function>
+            <function id="video_conferencing" title="Visioconférence">
+              <associatedApps>
+                <appId>app-12</appId>
+                <appId>app-21</appId>
+                <appId>app-6</appId>
+              </associatedApps>
+            </function>
+          </functions>
+        </subBlock>
+        <subBlock id="internship_management" title="Gestion des Stages">
+          <functions>
+            <function id="internship_agreements" title="Conventions de Stage">
+              <associatedApps>
+                <appId>app-14</appId>
+              </associatedApps>
+            </function>
+            <function id="company_partnerships" title="Partenariats Entreprises">
+              <associatedApps>
+                <appId>app-14</appId>
+              </associatedApps>
+            </function>
+          </functions>
+        </subBlock>
+      </subBlocks>
+    </block>
+
+    <block id="support_functions" title="Fonctions Support" type="support_functions" color="#f9f0ff">
+      <subBlocks>
+        <subBlock id="financial_management" title="Gestion Financière">
+          <functions>
+            <function id="budget_management" title="Gestion Budgétaire">
+              <associatedApps>
+                <appId>app-2</appId>
+              </associatedApps>
+            </function>
+            <function id="accounting" title="Comptabilité">
+              <associatedApps>
+                <appId>app-2</appId>
+              </associatedApps>
+            </function>
+            <function id="financial_reporting" title="Reporting Financier">
+              <associatedApps>
+                <appId>app-2</appId>
+                <appId>app-25</appId>
+              </associatedApps>
+            </function>
+          </functions>
+        </subBlock>
+        <subBlock id="it_support" title="Support Informatique">
+          <functions>
+            <function id="helpdesk" title="Assistance Utilisateurs">
+              <associatedApps>
+                <appId>app-11</appId>
+              </associatedApps>
+            </function>
+            <function id="asset_management" title="Gestion des Actifs">
+              <associatedApps>
+                <appId>app-11</appId>
+              </associatedApps>
+            </function>
+            <function id="it_infrastructure" title="Infrastructure IT">
+              <associatedApps>
+                <appId>app-11</appId>
+                <appId>app-10</appId>
+              </associatedApps>
+            </function>
+          </functions>
+        </subBlock>
+        <subBlock id="hr_functions" title="Ressources Humaines">
+          <functions>
+            <function id="time_management" title="Gestion du Temps">
+              <associatedApps>
+                <appId>app-19</appId>
+              </associatedApps>
+            </function>
+            <function id="staff_management" title="Gestion du Personnel">
+              <associatedApps>
+                <appId>app-19</appId>
+              </associatedApps>
+            </function>
+          </functions>
+        </subBlock>
+        <subBlock id="collaboration_tools" title="Outils Collaboratifs">
+          <functions>
+            <function id="document_sharing" title="Partage de Documents">
+              <associatedApps>
+                <appId>app-7</appId>
+                <appId>app-8</appId>
+                <appId>app-13</appId>
+                <appId>app-24</appId>
+              </associatedApps>
+            </function>
+            <function id="team_communication" title="Communication Équipe">
+              <associatedApps>
+                <appId>app-6</appId>
+                <appId>app-32</appId>
+              </associatedApps>
+            </function>
+          </functions>
+        </subBlock>
+      </subBlocks>
+    </block>
+
+    <block id="exchanges" title="Échanges" type="exchanges" color="#e6f7ff">
+      <subBlocks>
+        <subBlock id="internal_exchanges" title="Échanges Internes">
+          <functions>
+            <function id="sso_authentication" title="Authentification SSO">
+              <associatedApps>
+                <appId>app-10</appId>
+                <appId>app-9</appId>
+              </associatedApps>
+            </function>
+            <function id="data_integration" title="Intégration de Données">
+              <associatedApps>
+                <appId>app-22</appId>
+                <appId>app-34</appId>
+              </associatedApps>
+            </function>
+            <function id="portal_integration" title="Intégration Portail">
+              <associatedApps>
+                <appId>app-9</appId>
+              </associatedApps>
+            </function>
+          </functions>
+        </subBlock>
+        <subBlock id="external_exchanges" title="Échanges Externes">
+          <functions>
+            <function id="national_platforms" title="Plateformes Nationales">
+              <associatedApps>
+                <appId>app-30</appId>
+                <appId>app-5</appId>
+              </associatedApps>
+            </function>
+            <function id="partner_exchanges" title="Échanges Partenaires">
+              <associatedApps>
+                <appId>app-14</appId>
+                <appId>app-15</appId>
+              </associatedApps>
+            </function>
+          </functions>
+        </subBlock>
+        <subBlock id="api_services" title="Services API">
+          <functions>
+            <function id="web_services" title="Services Web">
+              <associatedApps>
+                <appId>app-1</appId>
+                <appId>app-2</appId>
+                <appId>app-22</appId>
+              </associatedApps>
+            </function>
+            <function id="rest_apis" title="APIs REST">
+              <associatedApps>
+                <appId>app-3</appId>
+                <appId>app-15</appId>
+                <appId>app-23</appId>
+              </associatedApps>
+            </function>
+          </functions>
+        </subBlock>
+      </subBlocks>
+    </block>
+
+    <block id="reference_data" title="Données de Référence" type="reference_data" color="#f6ffed">
+      <items>
+        <item id="student_repository" title="Référentiel Étudiants" description="Base de données centrale des étudiants"/>
+        <item id="staff_repository" title="Référentiel Personnel" description="Base de données du personnel universitaire"/>
+        <item id="courses_repository" title="Référentiel Formations" description="Catalogue des formations et cours"/>
+        <item id="facilities_repository" title="Référentiel Locaux" description="Gestion des salles et équipements"/>
+        <item id="partners_repository" title="Référentiel Partenaires" description="Base de données des entreprises partenaires"/>
+        <item id="library_collections" title="Collections Bibliothèques" description="Catalogues et ressources documentaires"/>
+      </items>
+    </block>
+
+    <block id="produced_data" title="Données Produites" type="produced_data" color="#fff2e8">
+      <items>
+        <item id="academic_transcripts" title="Relevés de Notes" description="Documents officiels de scolarité"/>
+        <item id="diplomas" title="Diplômes" description="Certifications et diplômes délivrés"/>
+        <item id="financial_reports" title="Rapports Financiers" description="Documents comptables et budgétaires"/>
+        <item id="research_outputs" title="Productions Scientifiques" description="Publications et travaux de recherche"/>
+        <item id="internship_reports" title="Rapports de Stage" description="Documents et évaluations de stages"/>
+        <item id="survey_results" title="Résultats d&#39;Enquêtes" description="Données d&#39;enquêtes et analyses"/>
+        <item id="digital_content" title="Contenus Numériques" description="Ressources pédagogiques et multimédia"/>
+        <item id="usage_statistics" title="Statistiques d&#39;Usage" description="Métriques d&#39;utilisation des systèmes"/>
+      </items>
+    </block>
+
+  </blocks>
+
+  <!-- Interconnexions entre applications -->
+  <interconnections>
+    <connection id="conn-1" from="app-10" to="app-1" type="authentication" description="Authentification SSO Apogée"/>
+    <connection id="conn-2" from="app-10" to="app-2" type="authentication" description="Authentification SSO SIFAC"/>
+    <connection id="conn-3" from="app-10" to="app-3" type="authentication" description="Authentification SSO Moodle"/>
+    <connection id="conn-4" from="app-10" to="app-9" type="authentication" description="Intégration ENT-CAS"/>
+    <connection id="conn-5" from="app-1" to="app-3" type="data_sync" description="Synchronisation données étudiants"/>
+    <connection id="conn-6" from="app-1" to="app-4" type="data_sync" description="Échange données scolarité"/>
+    <connection id="conn-7" from="app-1" to="app-5" type="data_sync" description="Interfaçage Apogée-Pégase"/>
+    <connection id="conn-8" from="app-1" to="app-20" type="data_sync" description="Import groupes étudiants ADE"/>
+    <connection id="conn-9" from="app-1" to="app-2" type="data_exchange" description="Échange données financières étudiants"/>
+    <connection id="conn-10" from="app-2" to="app-25" type="reporting" description="Données pour BI financière"/>
+    <connection id="conn-11" from="app-6" to="app-7" type="integration" description="Intégration Teams-Office 365"/>
+    <connection id="conn-12" from="app-7" to="app-8" type="integration" description="Suite Office-SharePoint"/>
+    <connection id="conn-13" from="app-9" to="app-6" type="portal_integration" description="Intégration ENT-Teams"/>
+    <connection id="conn-14" from="app-9" to="app-3" type="portal_integration" description="Portlet Moodle dans ENT"/>
+    <connection id="conn-15" from="app-14" to="app-1" type="data_sync" description="Synchronisation étudiants pour stages"/>
+    <connection id="conn-16" from="app-14" to="app-15" type="data_exchange" description="Partage données entreprises"/>
+    <connection id="conn-17" from="app-16" to="app-17" type="data_export" description="Export vers archives HAL"/>
+    <connection id="conn-18" from="app-17" to="app-18" type="data_sync" description="Synchronisation archives"/>
+    <connection id="conn-19" from="app-16" to="app-33" type="catalog_sync" description="Synchronisation catalogues"/>
+    <connection id="conn-20" from="app-22" to="app-1" type="data_integration" description="ETL données Apogée"/>
+    <connection id="conn-21" from="app-22" to="app-2" type="data_integration" description="ETL données SIFAC"/>
+    <connection id="conn-22" from="app-22" to="app-25" type="data_integration" description="Alimentation BI"/>
+    <connection id="conn-23" from="app-11" to="app-10" type="user_management" description="Gestion utilisateurs IT"/>
+    <connection id="conn-24" from="app-11" to="app-1" type="support" description="Support utilisateurs Apogée"/>
+    <connection id="conn-25" from="app-11" to="app-3" type="support" description="Support utilisateurs Moodle"/>
+    <connection id="conn-26" from="app-26" to="app-17" type="publication" description="Publication résultats recherche"/>
+    <connection id="conn-27" from="app-27" to="app-17" type="search" description="Indexation contenus HAL"/>
+    <connection id="conn-28" from="app-27" to="app-18" type="search" description="Recherche archives ORI-OAI"/>
+    <connection id="conn-29" from="app-23" to="app-1" type="data_export" description="Export listes étudiants"/>
+    <connection id="conn-30" from="app-23" to="app-25" type="reporting" description="Intégration résultats enquêtes"/>
+    <connection id="conn-31" from="app-24" to="app-3" type="file_transfer" description="Transfert ressources pédagogiques"/>
+    <connection id="conn-32" from="app-24" to="app-14" type="file_transfer" description="Échange documents stages"/>
+    <connection id="conn-33" from="app-28" to="app-1" type="data_sync" description="Synchronisation données campus"/>
+    <connection id="conn-34" from="app-28" to="app-3" type="integration" description="Intégration contenus pédagogiques"/>
+    <connection id="conn-35" from="app-29" to="app-9" type="content_integration" description="Publication contenus ENT"/>
+    <connection id="conn-36" from="app-29" to="app-17" type="content_sync" description="Publication actualités recherche"/>
+    <connection id="conn-37" from="app-30" to="app-15" type="data_exchange" description="Échange données candidatures"/>
+    <connection id="conn-38" from="app-5" to="app-30" type="data_sync" description="Remontée données Parcoursup"/>
+    <connection id="conn-39" from="app-34" to="app-1" type="master_data" description="Gestion référentiels communs"/>
+    <connection id="conn-40" from="app-34" to="app-2" type="master_data" description="Synchronisation référentiels financiers"/>
+    <connection id="conn-41" from="app-34" to="app-9" type="master_data" description="Alimentation référentiels ENT"/>
+  </interconnections>
+
+  <!-- Liens d'intégration manuels créés par l'utilisateur -->
+  <manualLinks>
+    <link id="manual-link-1" source="Apogée" target="SIFAC" weight="0.8" description="Intégration financière étudiants" manual="true" createdAt="2025-09-11T15:00:00.000Z"/>
+    <link id="manual-link-2" source="MOODLE" target="Talend" weight="0.6" description="ETL données pédagogiques" manual="true" createdAt="2025-09-11T15:01:00.000Z"/>
+    <link id="link-1757595599411" source="ADE" target="ALMA" weight="0.188" description="" manual="true" createdAt="2025-09-11T12:59:59.411Z"/>
+  </manualLinks>
+</posProject>
